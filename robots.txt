@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://slide-mine-developer.github.io/sitemap.xml
+Sitemap: https://slide-mind.mfonyuk.workers.dev/sitemap.xml
