@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://slide-mine-developer.github.io/sitemap.xml
+Sitemap: https://slide-mine.netlify.app/sitemap.xml
