@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+.nojekyll
+.netlify
+.wrangler
+node_modules
+wrangler.jsonc
+.assetsignore
