@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf6ee">
+<script src="theme.js"></script>
+<meta name="google-site-verification" content="G5iPZaGzyI33Hu0no0dfAtUZIxpMSfPIptcU4FcapaE">
+<title>Slide-Mind — презентации и конспекты с ИИ для Windows</title>
+<meta name="description" content="Slide-Mind — бесплатная программа для Windows: укажите тему, и ИИ соберёт презентацию, конспект или карточки. 24 шаблона, экспорт в PPTX, DOCX и PDF.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Slide-Mind — презентации и конспекты с ИИ">
+<meta property="og:description" content="Бесплатная программа для Windows: тема на входе, готовая презентация на выходе.">
+<meta property="og:url" content="https://slide-mine-developer.github.io/">
+<meta property="og:image" content="https://slide-mine-developer.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://slide-mine-developer.github.io/og.png">
+<link rel="canonical" href="https://slide-mine-developer.github.io/">
+<link rel="icon" type="image/webp" href="assets/logo.webp">
+<link rel="preload" href="assets/Onest.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i="skip">Перейти к содержимому</a>
+
+<header class="nav-shell">
+  <nav class="wrap nav" aria-label="Главное меню">
+    <a class="brand" href="#top"><img src="assets/logo.webp" width="32" height="32" alt="">Slide-Mind</a>
+    <div class="navlinks" id="navlinks">
+      <a href="#what" data-i="nav1">Возможности</a>
+      <a href="#templates" data-i="nav2">Шаблоны</a>
+      <a href="#new" data-i="nav3">Новое в 5.5</a>
+      <a href="#faq" data-i="nav4">Вопросы</a>
+      <a href="#donate" data-i="nav5">Поддержать</a>
+    </div>
+    <div class="navright">
+      <button id="themeBtn" class="theme-btn" type="button" aria-label="Тема: светлая или тёмная"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+        <div class="langs" role="group" aria-label="Language">
+        <button type="button" data-lang="ru" class="on">RU</button><button type="button" data-lang="ro">RO</button><button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="btn btn-solid btn-sm" href="#download" data-i="download">Скачать</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Меню"><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" data-enter>
+    <div class="wrap">
+      <div class="hero-top">
+        <h1 data-i="h1">Презентации и конспекты по любой теме — за пару минут</h1>
+        <div class="hero-side">
+          <p class="lead" data-i="heroLead">Slide-Mind — бесплатная программа для Windows. Укажите тему, и ИИ соберёт структуру, текст, графики и картинки, а вы доработаете результат и сохраните его в PPTX, DOCX или PDF.</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="https://github.com/Slide-mine-developer/slide-mind/releases/latest/download/Slide-Mind.exe"><span data-i="downloadWindows">Скачать для Windows</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14"/></svg></a>
+            <a class="btn btn-line" href="#templates" data-i="seeTemplates">Смотреть шаблоны</a>
+          </div>
+          <p class="hint" data-i="hint">Бесплатно · Windows 10 и 11 · один файл, устанавливается сам</p>
+          <p class="hint warn" data-i="smartHint">Windows может показать предупреждение: программа пока без цифровой подписи. <a href="#faq">Как запустить</a></p>
+          <p class="dl-count" hidden><span data-i="dlLabel">Скачали:</span> <b class="dl-n">0</b></p>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <div class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <picture><source media="not all" srcset="assets/app-dark-ru.webp"><img data-img="app" src="assets/app-ru.webp" width="1440" height="900" alt="Окно Slide-Mind: редактор презентации"></picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="result">
+    <div class="wrap">
+      <div class="head"><h2 data-i="resultTitle">Так выглядит готовая презентация</h2><p class="lead" data-i="resultLead">Это пример «Солнечная система» из программы: цифры, график, хронология и сравнение. Его можно открыть и менять сразу, без ключа ИИ.</p></div>
+      <div class="result-grid" id="dealt">
+        <figure class="slide-card"><img data-img="r-title" src="assets/r-title-ru.webp" width="1100" height="619" alt="Титульный слайд" loading="lazy"></figure>
+        <figure class="slide-card"><img data-img="r-chart" src="assets/r-chart-ru.webp" width="1100" height="619" alt="Слайд с графиком" loading="lazy"></figure>
+        <figure class="slide-card"><img data-img="r-time" src="assets/r-time-ru.webp" width="1100" height="619" alt="Слайд с хронологией" loading="lazy"></figure>
+        <figure class="slide-card"><img data-img="x-compare" src="assets/x-compare-ru.webp" width="1100" height="619" alt="Слайд со сравнением" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="what">
+    <div class="wrap">
+      <div class="head"><h2 data-i="whatTitle">Три инструмента в одном окне</h2><p class="lead" data-i="whatLead">Выберите формат, задайте тему и получите материал, который можно доработать, сохранить и использовать.</p></div>
+      <div class="bento b-what">
+        <a class="card big" href="#download">
+          <div class="ct"><span class="chip">PPTX</span><h3 data-i="presentations">Презентации</h3><p data-i="presentationsDesc">Слайды PowerPoint с фотографиями, фактами, графиками и хронологиями.</p></div>
+          <div class="media"><img data-img="r-big" src="assets/r-big-ru.webp" width="1100" height="619" alt="Слайд с крупной цифрой" loading="lazy"></div>
+        </a>
+        <a class="card" href="#download"><div class="ct"><span class="chip">DOCX · PDF</span><h3 data-i="notes">Конспекты</h3><p data-i="notesDesc">Структурированные заметки в Word или PDF с заголовками, списками и изображениями.</p></div><span class="ghost" aria-hidden="true">Aa</span></a>
+        <a class="card" href="#download"><div class="ct"><span class="chip">Q&amp;A</span><h3 data-i="cards">Карточки для обучения</h3><p data-i="cardsDesc">Вопросы и ответы для повторения материала, а также режим самопроверки.</p></div><span class="ghost" aria-hidden="true">?!</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="templates">
+    <div class="wrap">
+      <div class="head"><h2 data-i="templatesTitle">24 шаблона под вашу тему</h2><p class="lead" data-i="templatesLead">У каждого свои цвета и шрифты. Фон можно заменить своим фото.</p></div>
+      <div class="tpl-grid" id="tplGrid"><div class="tpl-cta" id="tplCta"><h3 data-i="tplCtaT">Все 24, включая новогодние, — в программе</h3><a class="btn btn-solid" href="https://github.com/Slide-mine-developer/slide-mind/releases/latest/download/Slide-Mind.exe" data-i="downloadWindows">Скачать для Windows</a></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="ai">
+    <div class="wrap">
+      <div class="head"><h2 data-i="aiTitle">ИИ помогает с деталями</h2><p class="lead" data-i="aiLead">Программа пишет не только текст: она подбирает цифры, картинки и даты и оформляет их как слайды.</p></div>
+      <div class="bento b-ai">
+        <article class="card ic-card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg></span><h3 data-i="charts">Цифры и графики</h3><p data-i="chartsDesc">Столбчатые, линейные и круговые диаграммы для важных фактов. Данные можно отредактировать вручную.</p></article>
+        <article class="card ic-card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span><h3 data-i="images">Подбор изображений</h3><p data-i="imagesDesc">Для слайдов подбираются подходящие изображения, а источники указываются в материале.</p></article>
+        <article class="card ic-card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/><circle cx="6" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M6 6v3m6-3v3m6-3v3"/></svg></span><h3 data-i="timelines">Хронологии</h3><p data-i="timelinesDesc">События с датами превращаются в наглядную временную шкалу.</p></article>
+        <article class="card ic-card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 15c4-5 8 3 18-3"/></svg></span><h3 data-i="backgrounds">Фоны и оформление</h3><p data-i="backgroundsDesc">Изображения и оформление помогают сделать слайды цельными и визуально выразительными.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="new">
+    <div class="wrap">
+      <div class="head"><p class="tag" data-i="newTag">Версия 5.5</p><h2 data-i="newTitle">Что нового в Slide-Mind</h2><p class="lead" data-i="newLead">Новогодние шаблоны и новые цвета, а ещё всё для защиты: открыть готовый PowerPoint, подготовиться к вопросам и повторить материал по карточкам.</p></div>
+      <ul class="bento b-new">
+        <li class="card sm wide"><h3 data-i="n0">Новогоднее обновление</h3><p data-i="n0d">Четыре новогодних шаблона, падающий снег, готовые презентации к празднику и открытка со своим текстом.</p></li>
+        <li class="card sm"><h3 data-i="n1">Открыть свой PowerPoint</h3><p data-i="n1d">Откройте файл .pptx и продолжите: переносятся тексты, таблицы, заметки и картинки. Оформление, анимации и диаграммы не переносятся.</p></li>
+        <li class="card sm"><h3 data-i="n2">Вопросы к защите</h3><p data-i="n2d">ИИ предлагает вопросы, которые могут задать по вашей работе, и черновики ответов.</p></li>
+        <li class="card sm"><h3 data-i="n3">Повторить сегодня</h3><p data-i="n3d">Карточки повторяются по расписанию, их можно выгрузить для Anki.</p></li>
+        <li class="card sm"><h3 data-i="n4">Слайды картинками</h3><p data-i="n4d">Сохраните все слайды в PNG размером 1920×1080.</p></li>
+        <li class="card sm"><h3 data-i="n5">Один проект — три вида</h3><p data-i="n5d">Презентацию, конспект или карточки можно превратить друг в друга: программа делает копию.</p></li>
+        <li class="card sm"><h3 data-i="n6">Копия всех проектов</h3><p data-i="n6d">Сохраните все работы в один файл и восстановите их. Имеющиеся проекты не затираются.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="how">
+    <div class="wrap">
+      <div class="head"><h2 data-i="howTitle">От темы до готового файла</h2></div>
+      <ol class="steps bento">
+        <li class="card"><h3 data-i="step1">Выберите формат</h3><p data-i="step1Desc">Конспект, презентация или карточки, затем подходящий шаблон.</p></li>
+        <li class="card"><h3 data-i="step2">Укажите тему</h3><p data-i="step2Desc">ИИ подготовит структуру, текст и подходящие визуальные элементы.</p></li>
+        <li class="card"><h3 data-i="step3">Сохраните результат</h3><p data-i="step3Desc">Проверьте материал, внесите изменения и экспортируйте в нужный формат.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap split">
+      <div class="head"><h2 data-i="faqTitle">Часто спрашивают</h2></div>
+      <div class="faq card">
+        <details><summary data-i="q1">Slide-Mind бесплатный?</summary><p data-i="a1">Да, программа бесплатная. Для генерации с ИИ нужен свой ключ: ключ Gemini можно получить бесплатно, программа покажет, как это сделать. Без ключа работают шаблоны, редактор и экспорт.</p></details>
+        <details><summary data-i="q2">Нужен ли интернет?</summary><p data-i="a2">Интернет нужен для генерации с ИИ и поиска картинок. Готовые проекты можно открывать, менять и сохранять без интернета.</p></details>
+        <details><summary data-i="q3">В каких форматах можно сохранить работу?</summary><p data-i="a3">Презентации и конспекты — в PPTX, DOCX, PDF, Excel, HTML и картинками PNG. Карточки — в Excel, PDF, PowerPoint и для Anki.</p></details>
+        <details><summary data-i="q4">Можно ли редактировать результат ИИ?</summary><p data-i="a4">Да. Перед сохранением можно проверить и изменить текст, структуру, изображения и данные.</p></details>
+        <details><summary data-i="q5">Насколько точна информация от ИИ?</summary><p data-i="a5">ИИ может допускать ошибки. Важные факты, даты и цифры стоит перепроверять перед использованием.</p></details>
+        <details><summary data-i="q6">Windows показывает предупреждение при запуске?</summary><p data-i="a6">Программа пока без цифровой подписи, поэтому SmartScreen может предупредить. Нажмите «Подробнее» → «Выполнить в любом случае».</p></details>
+        <details><summary data-i="q7">Где хранятся мои проекты?</summary><p data-i="a7">На вашем компьютере. Когда вы пользуетесь ИИ, тема и текст отправляются в выбранный вами сервис, например Gemini, а запросы для картинок — в сервисы поиска и перевода.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="donate">
+    <div class="wrap split">
+      <div class="head"><h2 data-i="donateTitle">Поддержать проект</h2><p class="lead" data-i="donateLead">Slide-Mind бесплатный. Если он вам пригодился, можно поддержать разработку любой суммой.</p></div>
+      <div class="donate card">
+        <img class="qr" src="assets/qr.png" width="148" height="148" alt="QR USDT TRC-20">
+        <div>
+          <p class="net">USDT · TRC-20 (TRON)</p>
+          <code id="donateAddr">TCkpnULyposWY9p9Es66T8Fufb565nUSXR</code>
+          <button class="btn btn-line btn-sm" id="donateCopy" type="button" data-i="donateCopy">Скопировать адрес</button>
+          <p class="warnline" data-i="donateWarn">Отправляйте только USDT в сети TRC-20. Перевод в другой сети не дойдёт, вернуть его нельзя.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="download">
+    <div class="wrap">
+      <h2 data-i="downloadTitle">Ваши идеи заслуживают хорошей подачи</h2>
+      <p data-i="downloadDesc">Скачайте Slide-Mind для Windows — это один файл, установка пройдёт сама.</p>
+      <a class="btn btn-light" href="https://github.com/Slide-mine-developer/slide-mind/releases/latest/download/Slide-Mind.exe"><span data-i="downloadWindows">Скачать для Windows</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top"><img src="assets/logo.webp" width="28" height="28" alt="">Slide-Mind</a>
+    <p data-i="footerNote">Создано, чтобы идеи становились понятнее.</p>
+    <p data-i="copyright">© 2026 Slide-Mind. Все права защищены.</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
