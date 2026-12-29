@@ -406,3 +406,11 @@ html[data-theme="dark"] .tpl-cta,html[data-theme="dark"] .cta{border-top:1px sol
   .navlinks a{min-height:60px;padding:0;font-size:22px;font-weight:560;color:var(--ink);border-bottom:1px solid var(--line)}
   .navlinks a::after{display:none}
 }
+
+/* Новое в версии: карточки со снимками программы */
+.b-shots{grid-template-columns:1fr 1fr}
+.b-shots .shot{display:flex;flex-direction:column;padding-bottom:0}
+.b-shots .ct{padding-bottom:32px}
+.b-shots .media{margin-top:auto}
+.sub{margin:72px 0 24px;font-size:28px;letter-spacing:-.02em}
+@media (max-width:860px){.b-shots{grid-template-columns:1fr}.b-shots .ct{padding-bottom:24px}.sub{margin:56px 0 20px;font-size:24px}}

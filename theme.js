@@ -7,7 +7,7 @@ var chosen=saved();
 function apply(){
   var t=chosen||(mq.matches?"dark":"light"),dark=t==="dark";
   html.setAttribute("data-theme",t);
-  var src=document.querySelector("picture source");if(src)src.media=dark?"all":"not all";
+  [].forEach.call(document.querySelectorAll("picture source"),function(src){src.media=dark?"all":"not all"});
   var meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=dark?"#19191b":"#fbf6ee";
   var b=document.getElementById("themeBtn");
   if(b){var n={ru:"Тема: светлая или тёмная",ro:"Temă: deschisă sau întunecată",en:"Theme: light or dark"};
