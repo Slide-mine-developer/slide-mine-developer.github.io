@@ -463,3 +463,8 @@ body,.hero,.sec,.sec.alt,.cta,html[data-theme="dark"] .hero,html[data-theme="dar
 /* без размытия или с настройкой «меньше прозрачности» панели почти сплошные */
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--glass:rgba(251,246,238,.94)}html[data-theme="dark"]{--glass:rgba(25,25,27,.94)}}
 @media (prefers-reduced-transparency:reduce){:root{--glass:#fbf6ee}html[data-theme="dark"]{--glass:#222225}}
+
+/* журнал изменений: вид как у вопросов */
+.log{scroll-margin-top:90px}
+.log ul{margin:0;padding:0 40px 28px 22px;list-style:disc;color:var(--muted);font-size:18px;line-height:1.5;max-width:70ch}
+.log li+li{margin-top:8px}
